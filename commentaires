@@ -1,0 +1,18 @@
+GOOGLE_CLIENT_ID=le_client_id_que_vous_avez_copié
+GOOGLE_CLIENT_SECRET=le_client_secret_que_vous_avez_copié
+GOOGLE_CALLBACK_URL=https://votre-domaine.alwaysdata.net/auth/google/callback
+
+
+
+
+
+
+
+
+https://elfried.alwaysdata.net/auth/google/callback
+
+
+id client = 377814936097-61jd5v9cks8vr3sojhbc4hebfv73jrec.apps.googleusercontent.com
+
+
+

@@ -1,0 +1,18 @@
+   quizResponse = null;
+        quizResponses = [
+            {
+                question: "Quelle est la capitale de la France ?",
+                options: ["Paris", "Lyon", "Marseille"],
+                answer: "Paris"
+            },
+            {
+                question: "Quelle est la capitale de la France ?",
+                options: ["Paris", "Lyon", "Marseille"],
+                answer: "Paris"
+            },
+            {
+                question: "Quelle est la capitale de la France ?",
+                options: ["Paris", "Lyon", "Marseille"],
+                answer: "Paris"
+            },
+        ];

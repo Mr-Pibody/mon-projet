@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Connexion Agent</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Connexion Agent</h2>
+        <form id="loginForm">
+            <label>Matricule :</label>
+            <input type="text" id="matricule" required>
+            <button type="submit">Se connecter</button>
+        </form>
+        <div id="error" class="error"></div>
+    </div>
+    <script>
+        document.getElementById('loginForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const matricule = document.getElementById('matricule').value;
+            const res = await fetch('/login', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ matricule })
+            });
+            const data = await res.json();
+            if (res.ok) {
+                if (data.redirect) {
+                    window.location.href = data.redirect;
+                } else {
+                    window.location.href = '/chat.html';
+                }
+            } else {
+                document.getElementById('error').innerText = data.error;
+            }
+        });
+    </script>
+</body>
+</html>
